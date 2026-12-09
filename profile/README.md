@@ -51,6 +51,15 @@ You can contribute in the following ways:
 Before you submit a contribution,
 read the contribution guidelines and code of conduct of the respective project.
 
+### Report bugs and suggest improvements
+
+Univention appreciates bug reports and suggestions for improvement.
+
+For instructions and links to the bug trackers
+for Nubus, UCS, UCS@school, and their components,
+see [Report bugs and suggest improvements](https://github.com/univention/Nubus#report-bugs-and-suggest-improvements)
+in the Nubus repository.
+
 ## Community and resources
 
 | Resource | Link |
