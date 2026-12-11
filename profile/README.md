@@ -2,7 +2,7 @@
 
 **Open Source. Digital Sovereignty. Identity and Access Management.**
 
-At Univention, we develop open source software
+At [Univention](https://www.univention.com), we develop open source software
 that enables organizations to build and operate sovereign IT environments.
 Our solutions focus on identity and access management,
 application integration,
@@ -16,7 +16,7 @@ and in giving organizations control over their digital infrastructure.
 | Project | Description |
 | --- | --- |
 | **[Univention Nubus](https://github.com/univention/Nubus)** | Modular Identity and Access Management (IAM) with an integrated portal, single sign-on, identity provisioning, and user self-service. Available for Kubernetes and as part of UCS. |
-| **[Univention Corporate Server (UCS)](https://github.com/univention/univention-corporate-server)** | An open source platform that combines identity management, Active Directory-compatible domain services, IT infrastructure management, and application integration. |
+| **[Univention Corporate Server (UCS)](https://github.com/univention/univention-corporate-server)** | An open source platform that combines the identity management of Univention Nubus with Active Directory-compatible domain services, IT infrastructure management, and application integration. |
 | **[UCS@school](https://github.com/univention/ucs-school)** | A UCS-based solution for managing digital identities, applications, and IT infrastructure across schools and educational organizations. |
 
 ## Tools and integrations
@@ -29,10 +29,8 @@ and in giving organizations control over their digital infrastructure.
 
 ## Get started
 
-- [Nubus components and source code](https://github.com/univention/Nubus)
-- [Nubus for Kubernetes - Operation Manual](https://docs.software-univention.de/nubus-kubernetes-operation/latest/en/index.html)
-- [Nubus for Kubernetes - Architecture Manual](https://docs.software-univention.de/nubus-kubernetes-architecture/latest/en/index.html)
 - [Univention Documentation](https://docs.software-univention.de/)
+- [Nubus components and source code](https://github.com/univention/Nubus)
 - [Explore all repositories](https://github.com/orgs/univention/repositories)
 
 ## Contribute
